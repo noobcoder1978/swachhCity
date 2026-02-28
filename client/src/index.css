@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --background-color: #f8f9fa; 
+  --text-color: #212529;       
+  --primary-color: #28a745;     
+  --card-bg: #ffffff;          
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  min-height: 85vh; 
+}
+
+.form-card {
+  width: 100%;
+  max-width: 450px; 
+  padding: 2.5rem;
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-radius: 10px;
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.admin-login-link {
+  display: block; 
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 1rem;
+  background-color: #e9ecef; 
+  color: #495057; 
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none; 
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.admin-login-link:hover {
+  background-color: #dee2e6; 
+  color: #212529;
+}
